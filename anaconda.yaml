@@ -3,6 +3,5 @@ upstream_sources:
   - github:
       identifier: jarro2783/bisonpp
       use_max_tag: true
-      exclude_regex: (?i)^(?=.*(?:(?<=\d)rc\d*|(?<=\d)dev\d+|(?:^|[-._])(?:alpha|beta|gamma|pre|preview)(?:\d+)?|[-._]rc\d+|(?:^|[-._])dev\d+|(?:\d+\.)+\d+[ab]\d*)).+$
-      from_pattern: ^v?(\d+(?:\.\d+)*.*)$
-      to_pattern: \1
+      from_pattern: ^(\d+\.\d+)-(\d+)$
+      to_pattern: \1_\2
